@@ -1,22 +1,18 @@
 Welcome to the opensource_hangman wiki!
 
 ***
-1. Introduce Hangman
+1. Roadmap
+    1. 개발계획 
+    2. 
 
-  The word to guess is represented by a row of dashes, representing each letter of the word. In most variants, proper nouns, such as names, places, and brands, are not allowed. If the guessing player suggests a letter which occurs in the word, the other player writes it in all its correct positions. If the suggested letter or number does not occur in the word, the other player draws one element of a hanged man stick figure as a tally mark.
+2. Project
 
-The player guessing the word may, at any time, attempt to guess the whole word. If the word is correct, the game is over and the guesser wins. Otherwise, the other player may choose to penalize the guesser by adding an element to the diagram. On the other hand, if the other player makes enough incorrect guesses to allow his opponent to complete the diagram, the game is also over, this time with the guesser losing. However, the guesser can also win by guessing all the letters or numbers that appears in the word, thereby completing the word, before the diagram is completed.
+   1. 자료구조 : Struct 사용  
+   2. 프로젝트 구조 : 
 
-![](https://image-proxy.namuwikiusercontent.com/r/http%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F6e%2FHangman.svg%2F250px-Hangman.svg.png)
-
-***
-
-2. Tutorial
-
-   1. Choose Topic. 
-   2. Input username.
-   3. Choose Alphabet using keyboard.
-   4. After one round, you can continue your game.
+   3. 알고리즘 : 스트링 비교
+   4. 기본기능 : user-defined-data, File I/O, Dynamic memory allocation, Function Pointer
+   5. 추가 기능 : 없음.
 
 ***
 
